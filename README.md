@@ -25,7 +25,7 @@ you will be requested to enter some data like project name and command that will
 * No need to upload projects physically either as an image or a regular build folder
 * Installation is very easy, you need to run Dashboard Backend & Frontend on single machine or separate them, and run agent on each machine that has projects deployed on it, so only one developer can handle this. 
 Therefore, no need for operations team to set-up a cluster.
-* You can also see project's logs by add the logs file path for each project.
+* You can also see project's logs by adding the logs file path for each project.
 
 #### Cons
 * Doesn't handle networks (loadbalancing, api-gateway, proxies, routing).
