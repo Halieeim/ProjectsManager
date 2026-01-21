@@ -28,4 +28,4 @@ Therefore, no need for operations team to set-up a cluster.
 * You can also see project's logs by add the logs file path for each project.
 
 #### Cons
-* Doesn't handle netwroks (loadbalancing, api-gateway, proxies, routing).
+* Doesn't handle networks (loadbalancing, api-gateway, proxies, routing).
