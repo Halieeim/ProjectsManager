@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+@layer components {
+  .fade-in {
+    @apply animate-fadeIn;
+  }
+
+  .slide-in {
+    @apply animate-slideIn;
+  }
+
+  .glass-effect {
+    @apply bg-slate-900/50 backdrop-blur-md border border-slate-700/30;
+  }
+
+  .glow-effect {
+    @apply shadow-lg shadow-blue-500/20;
+  }
+
+  .hover-scale {
+    @apply transition-all duration-200 hover:scale-105 hover:shadow-xl;
+  }
+
+  .status-badge {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium;
+  }
+
+  .status-connected {
+    @apply bg-green-500/10 text-green-400 border border-green-500/30;
+  }
+
+  .status-disconnected {
+    @apply bg-red-500/10 text-red-400 border border-red-500/30;
+  }
+
+  .status-running {
+    @apply bg-green-500/10 text-green-400;
+  }
+
+  .status-stopped {
+    @apply bg-red-500/10 text-red-400;
+  }
+
+  .pulse-dot {
+    @apply inline-block w-2 h-2 rounded-full animate-pulse;
+  }
+
+  .project-card {
+    @apply transition-all duration-300 rounded-lg;
+  }
+
+  .project-card:hover {
+    @apply translate-y-1 shadow-lg shadow-blue-500/10;
+  }
+
+  .btn-primary {
+    @apply px-4 py-2 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-lg font-medium transition-all duration-200 hover:shadow-lg hover:from-blue-600 hover:to-blue-700 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply px-4 py-2 bg-slate-700/50 hover:bg-slate-600/50 text-slate-100 border border-slate-600/50 rounded-lg font-medium transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-success {
+    @apply px-3 py-2 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-lg font-medium transition-all duration-200 hover:shadow-lg hover:shadow-green-500/20 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-danger {
+    @apply px-3 py-2 bg-gradient-to-r from-red-500 to-red-600 text-white rounded-lg font-medium transition-all duration-200 hover:shadow-lg hover:shadow-red-500/20 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-info {
+    @apply px-3 py-2 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-lg font-medium transition-all duration-200 hover:shadow-lg hover:shadow-blue-500/20 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+}
+
